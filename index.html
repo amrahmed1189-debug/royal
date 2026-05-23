@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>تعميم استخدام عطور ميسترال و رويال فى البخ </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Cairo', sans-serif;
+    background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2070&auto=format&fit=crop');
+    background-size:cover;
+    background-attachment:fixed;
+    color:#fff;
+    padding:40px 15px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:rgba(20,20,20,0.92);
+    border:1px solid rgba(212,175,55,0.25);
+    border-radius:28px;
+    overflow:hidden;
+    box-shadow:0 15px 50px rgba(0,0,0,0.5);
+    backdrop-filter:blur(8px);
+}
+
+/* HEADER */
+
+.header{
+    background:
+    linear-gradient(135deg,#1b1b1b,#3b2a1d,#6b4b2a);
+    text-align:center;
+    padding:45px 25px;
+    position:relative;
+}
+
+.header::after{
+    content:'';
+    position:absolute;
+    bottom:0;
+    right:0;
+    width:100%;
+    height:4px;
+    background:linear-gradient(to left,#d4af37,#8b5e34,#d4af37);
+}
+
+.header h1{
+    font-size:48px;
+    font-weight:800;
+    color:#f5d27c;
+    margin-bottom:10px;
+    letter-spacing:1px;
+}
+
+.header p{
+    font-size:20px;
+    color:#f1e1b0;
+}
+
+/* CONTENT */
+
+.content{
+    padding:45px;
+    line-height:2.2;
+    font-size:20px;
+    color:#f3f3f3;
+}
+
+.content p{
+    margin-bottom:25px;
+}
+
+.highlight{
+    color:#f5d27c;
+    font-weight:700;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+    margin:50px 0;
+}
+
+.product-card{
+    width:420px;
+    background:linear-gradient(180deg,#2a2a2a,#1a1a1a);
+    border-radius:25px;
+    overflow:hidden;
+    border:1px solid rgba(212,175,55,0.25);
+    transition:0.4s;
+    box-shadow:0 10px 35px rgba(0,0,0,0.35);
+    position:relative;
+}
+
+.product-card:hover{
+    transform:translateY(-10px) scale(1.02);
+    box-shadow:0 20px 50px rgba(212,175,55,0.25);
+}
+
+.product-card::before{
+    content:'SUMMER COLLECTION';
+    position:absolute;
+    top:15px;
+    left:15px;
+    background:#d4af37;
+    color:#000;
+    font-size:12px;
+    padding:6px 12px;
+    border-radius:30px;
+    font-weight:bold;
+    z-index:5;
+}
+
+.product-card img{
+    width:100%;
+    display:block;
+    background:#fff;
+}
+
+.product-info{
+    padding:25px;
+    text-align:center;
+}
+
+.product-info h2{
+    font-size:38px;
+    color:#f5d27c;
+    margin-bottom:10px;
+    font-weight:800;
+}
+
+.product-info p{
+    font-size:17px;
+    color:#d7d7d7;
+    line-height:1.9;
+}
+
+/* FOOTER */
+
+.footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    border-top:1px solid rgba(212,175,55,0.2);
+    color:#c9c9c9;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .header h1{
+        font-size:34px;
+    }
+
+    .header p{
+        font-size:16px;
+    }
+
+    .content{
+        padding:25px;
+        font-size:17px;
+    }
+
+    .product-card{
+        width:100%;
+    }
+
+    .product-info h2{
+        font-size:30px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>☀️ العطور الصيفية (ميسترال&رويال) ☀️</h1>
+        <p>التركيز على العطور المنعشة والخفيفة خلال موسم الصيف</p>
+    </div>
+
+    <div class="content">
+
+        <p>
+            السادة / فريق المبيعات المحترمين
+            <br><br>
+            تحية طيبة وبعد ،،،
+        </p>
+
+        <p>
+            مع حلول <span class="highlight">موسم الصيف</span> وارتفاع الطلب على العطور المنعشة والخفيفة ذات الطابع الصيفي،
+            نود التأكيد على أهمية التركيز خلال الفترة القادمة على الترويج بالعطور الصيفية داخل نقاط البيع.
+        </p>
+
+        <p>
+            يرجى من فريق المبيعات إبراز هذه الفئة للعملاء والتركيز على مزاياها المناسبة للأجواء الصيفية،
+            مثل <span class="highlight">الانتعاش والثبات المناسب للاستخدام اليومي</span>،
+            مع توجيه العملاء نحو الخيارات الأكثر ملاءمة للموسم.
+        </p>
+
+        <div class="products">
+
+            <!-- ROYAL -->
+
+            <div class="product-card">
+                <img src="عطر رويال (1).png" alt="ROYAL">
+                
+                <div class="product-info">
+                    <h2>ROYAL</h2>
+
+                    <p>
+                        عطر صيفي منعش يجمع بين الحمضيات والنفحات الخشبية
+                        ليمنح إحساساً بالحيوية والانتعاش طوال اليوم.
+                    </p>
+                </div>
+            </div>
+
+            <!-- MISTRAL -->
+
+            <div class="product-card">
+                <img src="عطر ميسترال (1).png" alt="MISTRAL">
+
+                <div class="product-info">
+                    <h2>MISTRAL</h2>
+
+                    <p>
+                        تركيبة عطرية خفيفة وعصرية مناسبة للاستخدام اليومي
+                        تمنح إحساساً بالنظافة والانتعاش في الأجواء الصيفية.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <p>
+            كما نأمل التركيز على <span class="highlight">البخ الخارجي وتجربة العطر المباشرة</span>
+            للعملاء لزيادة فرص البيع وتعزيز تجربة التسوق داخل المعارض.
+        </p>
+
+        <p>
+            شاكرين لكم تعاونكم الدائم ونتمنى لكم موسماً ناجحاً ومميزاً ،،،
+        </p>
+
+    </div>
+
+    <div class="footer">
+        الادارة العامة الماجد للعود-  إدارة المبيعات
+    </div>
+
+</div>
+
+</body>
+</html>
